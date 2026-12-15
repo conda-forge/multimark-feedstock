@@ -1,5 +1,5 @@
 context:
-  version: "0.7.1"
+  version: "0.8.0"
 
 package:
   name: multimark
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/posit-dev/multimark/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 9cd3ac27bdf026b82817ff3c8d3afb2372719c61d6804b745f98c565901097c6
+  sha256: daea93949b066fb9be680dc066d61fb61a5afe43f03009edd7297162cd1e3c7e
 
 build:
   number: 0
